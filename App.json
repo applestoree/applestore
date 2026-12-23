@@ -12,419 +12,453 @@
     "overflow": "hidden",
     "children": [
       {
-        "id": "MainContent",
-        "flex": 1,
+        "id": "MainLayout",
+        "height": "100%",
+        "width": "100%",
+        "maxWidth": "500px",
         "display": "flex",
         "flexDirection": "column",
-        "overflow": "auto",
-        "scrollable": true,
+        "overflow": "hidden",
         "children": [
           {
-            "id": "Home",
-            "name": "Home Page",
-            "route": "/",
-            "sections": [
+            "id": "Header",
+            "type": "shared",
+            "behavior": "page_variant",
+            "variants": {
+              "Home": [
+                "Logo",
+                "SearchBar",
+                "CartButton",
+                "ProfileButton"
+              ],
+              "Shop": [
+                "ShopTitle",
+                "SearchBar",
+                "CartButton"
+              ],
+              "Profile": [
+                "ProfileTitle",
+                "SettingsButton"
+              ],
+              "ProductsDetailPage": [
+                "BackButton",
+                "SearchBar",
+                "CartButton",
+                "ShareButton"
+              ],
+              "CartPage": [
+                "BackButton",
+                "CartTitle",
+                "EditCartButton"
+              ],
+              "CheckoutPage": [
+                "BackButton",
+                "CheckoutTitle"
+              ]
+            }
+          },
+          {
+            "id": "MainContent",
+            "flex": 1,
+            "minHeight": 0,
+            "display": "flex",
+            "flexDirection": "column",
+            "overflow": "auto",
+            "scrollable": true,
+            "children": [
               {
-                "id": "Header",
-                "components": [
-                  "Logo",
-                  "SearchBar",
-                  "CartButton",
-                  "ProfileButton"
+                "id": "Home",
+                "name": "Home Page",
+                "route": "/",
+                "sections": [
+                  {
+                    "id": "HeroBanner",
+                    "components": [
+                      "PromotionalBanner",
+                      "BannerCarousel"
+                    ]
+                  },
+                  {
+                    "id": "QuickCategories",
+                    "components": [
+                      "CategoryList",
+                      "CategoryItem"
+                    ]
+                  },
+                  {
+                    "id": "FeaturedProducts",
+                    "components": [
+                      "SectionTitle",
+                      "ProductCarousel",
+                      "ViewAllButton"
+                    ]
+                  },
+                  {
+                    "id": "PopularProducts",
+                    "components": [
+                      "SectionTitle",
+                      "ProductGrid"
+                    ]
+                  }
                 ]
               },
               {
-                "id": "HeroBanner",
-                "components": [
-                  "PromotionalBanner",
-                  "BannerCarousel"
+                "id": "Shop",
+                "name": "Shop Page",
+                "route": "/shop",
+                "sections": [
+                  {
+                    "id": "CategoryNavigation",
+                    "components": [
+                      "CategoryList",
+                      "CategoryItem"
+                    ]
+                  },
+                  {
+                    "id": "ShopToolbar",
+                    "components": [
+                      "ResultCount",
+                      "SortButton",
+                      "FilterButton"
+                    ]
+                  },
+                  {
+                    "id": "ProductListing",
+                    "components": [
+                      "ProductGrid",
+                      "ProductCard",
+                      "LoadMore"
+                    ]
+                  }
                 ]
               },
               {
-                "id": "QuickCategories",
-                "components": [
-                  "CategoryList",
-                  "CategoryItem"
-                ]
-              },
-              {
-                "id": "FeaturedProducts",
-                "components": [
-                  "SectionTitle",
-                  "ProductCarousel",
-                  "ViewAllButton"
-                ]
-              },
-              {
-                "id": "PopularProducts",
-                "components": [
-                  "SectionTitle",
-                  "ProductGrid"
-                ]
-              },
-              {
-                "id": "BottomNavigation",
-                "components": [
-                  "HomeTab",
-                  "ShopTab",
-                  "ProfileTab"
+                "id": "Profile",
+                "name": "Profile Page",
+                "route": "/profile",
+                "sections": [
+                  {
+                    "id": "AccountSummary",
+                    "components": [
+                      "Avatar",
+                      "CustomerName",
+                      "CustomerEmail",
+                      "EditProfileButton"
+                    ]
+                  },
+                  {
+                    "id": "AccountMenu",
+                    "components": [
+                      "MyOrders",
+                      "Wishlist",
+                      "Addresses",
+                      "PaymentMethods",
+                      "HelpCenter",
+                      "Settings",
+                      "SignOutButton"
+                    ]
+                  }
                 ]
               }
             ]
           },
           {
-            "id": "Shop",
-            "name": "Shop Page",
-            "route": "/shop",
-            "sections": [
+            "id": "BottomNavigation",
+            "components": [
+              "HomeTab",
+              "ShopTab",
+              "ProfileTab"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "StandaloneLayout",
+        "height": "100%",
+        "width": "100%",
+        "maxWidth": "500px",
+        "display": "flex",
+        "flexDirection": "column",
+        "overflow": "hidden",
+        "children": [
+          {
+            "id": "Header",
+            "type": "shared",
+            "behavior": "page_variant",
+            "variants": {
+              "Home": [
+                "Logo",
+                "SearchBar",
+                "CartButton",
+                "ProfileButton"
+              ],
+              "Shop": [
+                "ShopTitle",
+                "SearchBar",
+                "CartButton"
+              ],
+              "Profile": [
+                "ProfileTitle",
+                "SettingsButton"
+              ],
+              "ProductsDetailPage": [
+                "BackButton",
+                "SearchBar",
+                "CartButton",
+                "ShareButton"
+              ],
+              "CartPage": [
+                "BackButton",
+                "CartTitle",
+                "EditCartButton"
+              ],
+              "CheckoutPage": [
+                "BackButton",
+                "CheckoutTitle"
+              ]
+            }
+          },
+          {
+            "id": "StandaloneContent",
+            "flex": 1,
+            "minHeight": 0,
+            "display": "flex",
+            "flexDirection": "column",
+            "overflow": "auto",
+            "scrollable": true,
+            "children": [
               {
-                "id": "Header",
-                "components": [
-                  "ShopTitle",
-                  "SearchBar",
-                  "CartButton"
+                "id": "ProductsDetailPage",
+                "name": "Product Detail Page",
+                "route": "/product/:productId",
+                "sections": [
+                  {
+                    "id": "ProductGallery",
+                    "components": [
+                      "ProductImages",
+                      "ProductVideo",
+                      "WishlistButton"
+                    ]
+                  },
+                  {
+                    "id": "ProductInfo",
+                    "components": [
+                      "ProductName",
+                      "ProductRating",
+                      "ReviewCount",
+                      "SoldCount"
+                    ]
+                  },
+                  {
+                    "id": "ProductPrice",
+                    "components": [
+                      "OriginalPrice",
+                      "DiscountPrice",
+                      "DiscountPercentage",
+                      "InstallmentInfo"
+                    ]
+                  },
+                  {
+                    "id": "ProductVariant",
+                    "components": [
+                      "ColorSelection",
+                      "SizeSelection",
+                      "OtherVariants"
+                    ]
+                  },
+                  {
+                    "id": "ShippingInfo",
+                    "components": [
+                      "DeliveryLocation",
+                      "ShippingOptions",
+                      "ShippingCost",
+                      "EstimatedDelivery"
+                    ]
+                  },
+                  {
+                    "id": "SellerInfo",
+                    "components": [
+                      "StoreName",
+                      "StoreRating",
+                      "SellerLocation",
+                      "VisitStore"
+                    ]
+                  },
+                  {
+                    "id": "ProductDescription",
+                    "components": [
+                      "ProductDetails",
+                      "Specifications"
+                    ]
+                  },
+                  {
+                    "id": "Reviews",
+                    "components": [
+                      "OverallRating",
+                      "CustomerReviews",
+                      "CustomerPhotos",
+                      "ReviewFilters"
+                    ]
+                  },
+                  {
+                    "id": "Recommendations",
+                    "components": [
+                      "SimilarProducts",
+                      "RelatedProducts"
+                    ]
+                  }
                 ]
               },
               {
-                "id": "CategoryNavigation",
-                "components": [
-                  "CategoryList",
-                  "CategoryItem"
+                "id": "CartPage",
+                "name": "Shopping Cart",
+                "route": "/cart",
+                "sections": [
+                  {
+                    "id": "CartSelection",
+                    "components": [
+                      "SelectAllCheckbox",
+                      "SelectedItemCount"
+                    ]
+                  },
+                  {
+                    "id": "SellerGroup",
+                    "components": [
+                      "StoreCheckbox",
+                      "StoreName",
+                      "StoreBadge"
+                    ]
+                  },
+                  {
+                    "id": "CartItems",
+                    "components": [
+                      "ProductCheckbox",
+                      "ProductImage",
+                      "ProductName",
+                      "ProductVariant",
+                      "ProductPrice",
+                      "OriginalPrice",
+                      "DiscountBadge",
+                      "QuantitySelector",
+                      "RemoveButton",
+                      "MoveToWishlistButton"
+                    ]
+                  },
+                  {
+                    "id": "CartVoucher",
+                    "components": [
+                      "StoreVoucher",
+                      "ApplyVoucher"
+                    ]
+                  },
+                  {
+                    "id": "CartRecommendation",
+                    "components": [
+                      "RecommendedProducts",
+                      "SimilarProducts"
+                    ]
+                  },
+                  {
+                    "id": "CartSummary",
+                    "components": [
+                      "SelectedItemCount",
+                      "ProductSubtotal",
+                      "EstimatedDiscount",
+                      "TotalPrice"
+                    ]
+                  }
+                ],
+                "states": [
+                  "EmptyCart",
+                  "CartWithItems",
+                  "SelectedItems",
+                  "UnselectedItems"
                 ]
               },
               {
-                "id": "ShopToolbar",
-                "components": [
-                  "ResultCount",
-                  "SortButton",
-                  "FilterButton"
-                ]
-              },
-              {
-                "id": "ProductListing",
-                "components": [
-                  "ProductGrid",
-                  "ProductCard",
-                  "LoadMore"
-                ]
-              },
-              {
-                "id": "BottomNavigation",
-                "components": [
-                  "HomeTab",
-                  "ShopTab",
-                  "ProfileTab"
+                "id": "CheckoutPage",
+                "name": "Checkout Page",
+                "route": "/checkout",
+                "sections": [
+                  {
+                    "id": "ShippingAddress",
+                    "components": [
+                      "RecipientName",
+                      "PhoneNumber",
+                      "CompleteAddress",
+                      "ChangeAddress"
+                    ]
+                  },
+                  {
+                    "id": "ProductSummary",
+                    "components": [
+                      "StoreName",
+                      "ProductImage",
+                      "ProductName",
+                      "ProductVariant",
+                      "ProductQuantity",
+                      "ProductPrice"
+                    ]
+                  },
+                  {
+                    "id": "ShippingOptions",
+                    "components": [
+                      "ShippingService",
+                      "ShippingType",
+                      "EstimatedDelivery",
+                      "ShippingCost"
+                    ]
+                  },
+                  {
+                    "id": "Vouchers",
+                    "components": [
+                      "StoreVoucher",
+                      "TokopediaVoucher",
+                      "FreeShippingVoucher",
+                      "ApplyVoucher"
+                    ]
+                  },
+                  {
+                    "id": "PaymentMethod",
+                    "components": [
+                      "BankTransfer",
+                      "VirtualAccount",
+                      "EWallet",
+                      "CreditDebitCard",
+                      "OtherPaymentMethods"
+                    ]
+                  },
+                  {
+                    "id": "OrderSummary",
+                    "components": [
+                      "ProductSubtotal",
+                      "ShippingFee",
+                      "ServiceFee",
+                      "Discount",
+                      "TotalPayment"
+                    ]
+                  }
                 ]
               }
             ]
           },
           {
-            "id": "Profile",
-            "name": "Profile Page",
-            "route": "/profile",
-            "sections": [
-              {
-                "id": "Header",
-                "components": [
-                  "ProfileTitle",
-                  "SettingsButton"
-                ]
-              },
-              {
-                "id": "AccountSummary",
-                "components": [
-                  "Avatar",
-                  "CustomerName",
-                  "CustomerEmail",
-                  "EditProfileButton"
-                ]
-              },
-              {
-                "id": "AccountMenu",
-                "components": [
-                  "MyOrders",
-                  "Wishlist",
-                  "Addresses",
-                  "PaymentMethods",
-                  "HelpCenter",
-                  "Settings",
-                  "SignOutButton"
-                ]
-              },
-              {
-                "id": "BottomNavigation",
-                "components": [
-                  "HomeTab",
-                  "ShopTab",
-                  "ProfileTab"
-                ]
-              }
-            ]
-          },
-          {
-            "id": "ProductsDetailPage",
-            "name": "Product Detail Page",
-            "route": "/product/:productId",
-            "sections": [
-              {
-                "id": "Header",
-                "components": [
-                  "BackButton",
-                  "SearchBar",
-                  "CartButton",
-                  "ShareButton"
-                ]
-              },
-              {
-                "id": "ProductGallery",
-                "components": [
-                  "ProductImages",
-                  "ProductVideo",
-                  "WishlistButton"
-                ]
-              },
-              {
-                "id": "ProductInfo",
-                "components": [
-                  "ProductName",
-                  "ProductRating",
-                  "ReviewCount",
-                  "SoldCount"
-                ]
-              },
-              {
-                "id": "ProductPrice",
-                "components": [
-                  "OriginalPrice",
-                  "DiscountPrice",
-                  "DiscountPercentage",
-                  "InstallmentInfo"
-                ]
-              },
-              {
-                "id": "ProductVariant",
-                "components": [
-                  "ColorSelection",
-                  "SizeSelection",
-                  "OtherVariants"
-                ]
-              },
-              {
-                "id": "ShippingInfo",
-                "components": [
-                  "DeliveryLocation",
-                  "ShippingOptions",
-                  "ShippingCost",
-                  "EstimatedDelivery"
-                ]
-              },
-              {
-                "id": "SellerInfo",
-                "components": [
-                  "StoreName",
-                  "StoreRating",
-                  "SellerLocation",
-                  "VisitStore"
-                ]
-              },
-              {
-                "id": "ProductDescription",
-                "components": [
-                  "ProductDetails",
-                  "Specifications"
-                ]
-              },
-              {
-                "id": "Reviews",
-                "components": [
-                  "OverallRating",
-                  "CustomerReviews",
-                  "CustomerPhotos",
-                  "ReviewFilters"
-                ]
-              },
-              {
-                "id": "Recommendations",
-                "components": [
-                  "SimilarProducts",
-                  "RelatedProducts"
-                ]
-              },
-              {
-                "id": "BottomCTA",
-                "position": "sticky",
-                "bottom": 0,
-                "components": [
-                  "ChatSeller",
-                  "AddToCart",
-                  "BuyNow"
-                ]
-              }
-            ]
-          },
-          {
-            "id": "CartPage",
-            "name": "Shopping Cart",
-            "route": "/cart",
-            "sections": [
-              {
-                "id": "Header",
-                "components": [
-                  "BackButton",
-                  "CartTitle",
-                  "EditCartButton"
-                ]
-              },
-              {
-                "id": "CartSelection",
-                "components": [
-                  "SelectAllCheckbox",
-                  "SelectedItemCount"
-                ]
-              },
-              {
-                "id": "SellerGroup",
-                "components": [
-                  "StoreCheckbox",
-                  "StoreName",
-                  "StoreBadge"
-                ]
-              },
-              {
-                "id": "CartItems",
-                "components": [
-                  "ProductCheckbox",
-                  "ProductImage",
-                  "ProductName",
-                  "ProductVariant",
-                  "ProductPrice",
-                  "OriginalPrice",
-                  "DiscountBadge",
-                  "QuantitySelector",
-                  "RemoveButton",
-                  "MoveToWishlistButton"
-                ]
-              },
-              {
-                "id": "CartVoucher",
-                "components": [
-                  "StoreVoucher",
-                  "ApplyVoucher"
-                ]
-              },
-              {
-                "id": "CartRecommendation",
-                "components": [
-                  "RecommendedProducts",
-                  "SimilarProducts"
-                ]
-              },
-              {
-                "id": "CartSummary",
-                "components": [
-                  "SelectedItemCount",
-                  "ProductSubtotal",
-                  "EstimatedDiscount",
-                  "TotalPrice"
-                ]
-              },
-              {
-                "id": "BottomCTA",
-                "position": "sticky",
-                "bottom": 0,
-                "components": [
-                  "TotalPrice",
-                  "CheckoutButton"
-                ]
-              }
-            ],
-            "states": [
-              "EmptyCart",
-              "CartWithItems",
-              "SelectedItems",
-              "UnselectedItems"
-            ]
-          },
-          {
-            "id": "CheckoutPage",
-            "name": "Checkout Page",
-            "route": "/checkout",
-            "sections": [
-              {
-                "id": "Header",
-                "components": [
-                  "BackButton",
-                  "CheckoutTitle"
-                ]
-              },
-              {
-                "id": "ShippingAddress",
-                "components": [
-                  "RecipientName",
-                  "PhoneNumber",
-                  "CompleteAddress",
-                  "ChangeAddress"
-                ]
-              },
-              {
-                "id": "ProductSummary",
-                "components": [
-                  "StoreName",
-                  "ProductImage",
-                  "ProductName",
-                  "ProductVariant",
-                  "ProductQuantity",
-                  "ProductPrice"
-                ]
-              },
-              {
-                "id": "ShippingOptions",
-                "components": [
-                  "ShippingService",
-                  "ShippingType",
-                  "EstimatedDelivery",
-                  "ShippingCost"
-                ]
-              },
-              {
-                "id": "Vouchers",
-                "components": [
-                  "StoreVoucher",
-                  "TokopediaVoucher",
-                  "FreeShippingVoucher",
-                  "ApplyVoucher"
-                ]
-              },
-              {
-                "id": "PaymentMethod",
-                "components": [
-                  "BankTransfer",
-                  "VirtualAccount",
-                  "EWallet",
-                  "CreditDebitCard",
-                  "OtherPaymentMethods"
-                ]
-              },
-              {
-                "id": "OrderSummary",
-                "components": [
-                  "ProductSubtotal",
-                  "ShippingFee",
-                  "ServiceFee",
-                  "Discount",
-                  "TotalPayment"
-                ]
-              },
-              {
-                "id": "BottomCTA",
-                "position": "sticky",
-                "bottom": 0,
-                "components": [
-                  "TotalPayment",
-                  "PayButton"
-                ]
-              }
-            ]
+            "id": "BottomAction",
+            "type": "shared",
+            "behavior": "page_variant",
+            "hideWhenNotRequired": true,
+            "variants": {
+              "ProductsDetailPage": [
+                "AddToCart",
+                "BuyNow"
+              ],
+              "CartPage": [
+                "CheckoutButton"
+              ],
+              "CheckoutPage": [
+                "PayButton"
+              ]
+            }
           }
         ]
       }
@@ -512,7 +546,15 @@
         "trigger": "PayButton",
         "action": "placeOrder"
       }
-    ]
+    ],
+    "layoutByRoute": {
+      "/": "MainLayout",
+      "/shop": "MainLayout",
+      "/profile": "MainLayout",
+      "/product/:productId": "StandaloneLayout",
+      "/cart": "StandaloneLayout",
+      "/checkout": "StandaloneLayout"
+    }
   },
   "sharedState": {
     "cart": {
