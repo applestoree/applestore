@@ -142,9 +142,9 @@ function ProductDetailPage({ product, onAdd, navigate }) {
   </div>;
 }
 
-function CartPage({ cart, updateQty, removeItem, onOpen }) {
+function CartPage({ cart, updateQty, removeItem, onOpen, navigate }) {
   const items = Object.values(cart);
-  if (!items.length) return <div className="empty-state cart-empty"><div className="empty-cart-icon"><Icon name="cart" size={34}/></div><h2>Your cart is waiting</h2><p>Add something you love and it will appear here.</p><Button onClick={() => window.history.pushState({}, "", "/shop") && window.dispatchEvent(new PopStateEvent("popstate"))}>Explore products</Button></div>;
+  if (!items.length) return <div className="empty-state cart-empty"><div className="empty-cart-icon"><Icon name="cart" size={34}/></div><h2>Your cart is waiting</h2><p>Add something you love and it will appear here.</p><Button onClick={() => navigate("/shop")}>Explore products</Button></div>;
   return <div className="page-stack"><div className="cart-page-heading"><span className="eyebrow">YOUR SELECTION</span><h1>Shopping cart</h1><p>{items.reduce((n,x)=>n+x.qty,0)} items in your cart</p></div>{items.map(({product,qty})=><article className="cart-item" key={product.id}><button className="cart-item__image" onClick={()=>onOpen(product.id)}><img src={product.image} alt={product.name}/></button><div className="cart-item__details"><button className="cart-item__name" onClick={()=>onOpen(product.id)}>{product.name}</button><span className="muted-copy">{product.category}</span><strong>{money(product.price)}</strong><div className="cart-item__controls"><div className="quantity-control compact"><button onClick={()=>updateQty(product.id,qty-1)} aria-label="Decrease quantity"><Icon name="minus" size={15}/></button><strong>{qty}</strong><button onClick={()=>updateQty(product.id,qty+1)} aria-label="Increase quantity"><Icon name="plus" size={15}/></button></div><button className="remove-button" onClick={()=>removeItem(product.id)}><Icon name="trash" size={15}/> Remove</button></div></div></article>)}</div>;
 }
 
@@ -152,7 +152,7 @@ function CheckoutPage({ cart, total, onPay }) {
   const [name,setName]=useState(""); const [phone,setPhone]=useState(""); const [address,setAddress]=useState(""); const [payment,setPayment]=useState("bank");
   const items=Object.values(cart);
   if (!items.length) return <div className="empty-state"><h2>Your cart is empty</h2><p>Add products before checkout.</p></div>;
-  return <form className="page-stack checkout-form" onSubmit={e=>{e.preventDefault();onPay({name,phone,address,payment});}}>
+  return <form id="checkout-form" className="page-stack checkout-form" onSubmit={e=>{e.preventDefault();onPay({name,phone,address,payment});}}>
     <div className="cart-page-heading"><span className="eyebrow">ALMOST THERE</span><h1>Checkout</h1><p>Review your details and complete your order.</p></div>
     <section className="form-panel"><h3>Delivery information</h3><label>Recipient name<input required value={name} onChange={e=>setName(e.target.value)} placeholder="Your full name"/></label><label>Phone number<input required type="tel" value={phone} onChange={e=>setPhone(e.target.value)} placeholder="+62 812 3456 7890"/></label><label>Delivery address<textarea required value={address} onChange={e=>setAddress(e.target.value)} placeholder="Street, building, city, postal code" rows="3"/></label></section>
     <section className="form-panel"><h3>Payment method</h3>{[{id:"bank",label:"Bank transfer"},{id:"ewallet",label:"E-wallet"},{id:"card",label:"Credit / debit card"}].map(x=><label className="payment-option" key={x.id}><input type="radio" name="payment" value={x.id} checked={payment===x.id} onChange={()=>setPayment(x.id)}/><span>{x.label}</span></label>)}</section>
@@ -225,7 +225,7 @@ export default function App() {
     if(page==="shop") return <ShopPage products={visibleProducts} onOpen={id=>navigate(`/product/${id}`)} onAdd={addToCart} category={category} setCategory={setCategory} sort={sort} setSort={setSort}/>;
     if(page==="profile") return <ProfilePage navigate={navigate}/>;
     if(page==="product") return <ProductDetailPage key={productId} product={selectedProduct} onAdd={addToCart} navigate={navigate}/>;
-    if(page==="cart") return <CartPage cart={cart} updateQty={updateQty} removeItem={removeItem} onOpen={id=>navigate(`/product/${id}`)} />;
+    if(page==="cart") return <CartPage cart={cart} updateQty={updateQty} removeItem={removeItem} onOpen={id=>navigate(`/product/${id}`)} navigate={navigate} />;
     return <CheckoutPage cart={cart} total={total} onPay={onPay}/>;
   };
 
@@ -238,7 +238,7 @@ export default function App() {
         {standalone ? (
           <div className="standalone-layout">
             <main className="standalone-content" key={route}>{renderPage()}</main>
-            <BottomAction page={page} total={total} onAdd={()=>selectedProduct&&addToCart(selectedProduct)} onBuy={()=>navigate("/checkout")} onCheckout={()=>navigate("/checkout")} onPay={()=>onPay(checkoutData)} disabled={page==="cart"&&!total.count}/>
+            <BottomAction page={page} total={total} onAdd={()=>selectedProduct&&addToCart(selectedProduct)} onBuy={()=>{if(selectedProduct)addToCart(selectedProduct);navigate("/checkout");}} onCheckout={()=>navigate("/checkout")} onPay={()=>document.getElementById("checkout-form")?.requestSubmit()} disabled={page==="cart"&&!total.count}/>
           </div>
         ) : (
           <div className="main-layout">
