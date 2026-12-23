@@ -604,5 +604,4941 @@
       "CartPage",
       "CheckoutPage"
     ]
+  },
+  "components": {
+    "AddToCart": {
+      "type": "button",
+      "purpose": "AddToCart UI component",
+      "elements": [
+        {
+          "id": "ButtonLabel",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "CartPlusIcon",
+          "type": "icon",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "LoadingIndicator",
+          "type": "element",
+          "order": 3,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "pressed",
+        "disabled",
+        "loading"
+      ],
+      "accessibility": {
+        "semantic": "button",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "Addresses": {
+      "type": "display",
+      "purpose": "Addresses UI component",
+      "elements": [
+        {
+          "id": "MenuIcon",
+          "type": "icon",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "MenuLabel",
+          "type": "text",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "TrailingChevron",
+          "type": "element",
+          "order": 3,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "ApplyVoucher": {
+      "type": "button",
+      "purpose": "ApplyVoucher UI component",
+      "elements": [
+        {
+          "id": "ButtonLabel",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "ApplyIcon",
+          "type": "icon",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "pressed",
+        "disabled",
+        "loading"
+      ],
+      "accessibility": {
+        "semantic": "button",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "Avatar": {
+      "type": "media",
+      "purpose": "Avatar UI component",
+      "elements": [
+        {
+          "id": "AvatarImage",
+          "type": "image",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "FallbackInitials",
+          "type": "element",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "OnlineIndicator",
+          "type": "element",
+          "order": 3,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "loading",
+        "loaded",
+        "fallback"
+      ],
+      "accessibility": {
+        "semantic": "image_or_media",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "BackButton": {
+      "type": "button",
+      "purpose": "BackButton UI component",
+      "elements": [
+        {
+          "id": "BackIcon",
+          "type": "icon",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "AccessibleLabel",
+          "type": "text",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "pressed",
+        "disabled",
+        "loading"
+      ],
+      "accessibility": {
+        "semantic": "button",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "BankTransfer": {
+      "type": "display",
+      "purpose": "BankTransfer UI component",
+      "elements": [
+        {
+          "id": "MethodIcon",
+          "type": "icon",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "MethodName",
+          "type": "text",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "SelectionControl",
+          "type": "control",
+          "order": 3,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "BannerCarousel": {
+      "type": "container",
+      "purpose": "BannerCarousel UI component",
+      "elements": [
+        {
+          "id": "SlideTrack",
+          "type": "collection",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "Slide",
+          "type": "element",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "PaginationDots",
+          "type": "element",
+          "order": 3,
+          "required": true
+        },
+        {
+          "id": "PreviousButton",
+          "type": "button",
+          "order": 4,
+          "required": true
+        },
+        {
+          "id": "NextButton",
+          "type": "button",
+          "order": 5,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "BuyNow": {
+      "type": "button",
+      "purpose": "BuyNow UI component",
+      "elements": [
+        {
+          "id": "ButtonLabel",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "ArrowIcon",
+          "type": "icon",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "LoadingIndicator",
+          "type": "element",
+          "order": 3,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "pressed",
+        "disabled",
+        "loading"
+      ],
+      "accessibility": {
+        "semantic": "button",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "CartButton": {
+      "type": "button",
+      "purpose": "CartButton UI component",
+      "elements": [
+        {
+          "id": "CartIcon",
+          "type": "icon",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "ItemCountBadge",
+          "type": "element",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "pressed",
+        "disabled",
+        "loading"
+      ],
+      "accessibility": {
+        "semantic": "button",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "CartTitle": {
+      "type": "display",
+      "purpose": "CartTitle UI component",
+      "elements": [
+        {
+          "id": "Title",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "SelectedCount",
+          "type": "text",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "CategoryItem": {
+      "type": "media",
+      "purpose": "CategoryItem UI component",
+      "elements": [
+        {
+          "id": "CategoryImage",
+          "type": "image",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "CategoryLabel",
+          "type": "text",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "loading",
+        "loaded",
+        "fallback"
+      ],
+      "accessibility": {
+        "semantic": "image_or_media",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "CategoryList": {
+      "type": "container",
+      "purpose": "CategoryList UI component",
+      "elements": [
+        {
+          "id": "CategoryTrack",
+          "type": "collection",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "CategoryItem",
+          "type": "element",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "ChangeAddress": {
+      "type": "button",
+      "purpose": "ChangeAddress UI component",
+      "elements": [
+        {
+          "id": "ButtonLabel",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "ChevronIcon",
+          "type": "icon",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "pressed",
+        "disabled",
+        "loading"
+      ],
+      "accessibility": {
+        "semantic": "button",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "CheckoutButton": {
+      "type": "button",
+      "purpose": "CheckoutButton UI component",
+      "elements": [
+        {
+          "id": "ButtonLabel",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "ArrowIcon",
+          "type": "icon",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "LoadingIndicator",
+          "type": "element",
+          "order": 3,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "pressed",
+        "disabled",
+        "loading"
+      ],
+      "accessibility": {
+        "semantic": "button",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "CheckoutTitle": {
+      "type": "display",
+      "purpose": "CheckoutTitle UI component",
+      "elements": [
+        {
+          "id": "Title",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "StepIndicator",
+          "type": "element",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "ColorSelection": {
+      "type": "input",
+      "purpose": "ColorSelection UI component",
+      "elements": [
+        {
+          "id": "Label",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "SelectedValue",
+          "type": "control",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "ColorOptionList",
+          "type": "collection",
+          "order": 3,
+          "required": true
+        },
+        {
+          "id": "ColorOption",
+          "type": "element",
+          "order": 4,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "focused",
+        "filled",
+        "disabled",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "form_control",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "CompleteAddress": {
+      "type": "data",
+      "purpose": "CompleteAddress UI component",
+      "elements": [
+        {
+          "id": "FieldLabel",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "AddressValue",
+          "type": "control",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "CreditDebitCard": {
+      "type": "display",
+      "purpose": "CreditDebitCard UI component",
+      "elements": [
+        {
+          "id": "MethodIcon",
+          "type": "icon",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "MethodName",
+          "type": "text",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "SelectionControl",
+          "type": "control",
+          "order": 3,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "CustomerEmail": {
+      "type": "data",
+      "purpose": "CustomerEmail UI component",
+      "elements": [
+        {
+          "id": "EmailText",
+          "type": "text",
+          "order": 1,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "CustomerName": {
+      "type": "data",
+      "purpose": "CustomerName UI component",
+      "elements": [
+        {
+          "id": "NameText",
+          "type": "text",
+          "order": 1,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "CustomerPhotos": {
+      "type": "data",
+      "purpose": "CustomerPhotos UI component",
+      "elements": [
+        {
+          "id": "PhotoGrid",
+          "type": "image",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "PhotoItem",
+          "type": "image",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "CustomerReviews": {
+      "type": "container",
+      "purpose": "CustomerReviews UI component",
+      "elements": [
+        {
+          "id": "ReviewList",
+          "type": "collection",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "ReviewItem",
+          "type": "element",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "DeliveryLocation": {
+      "type": "display",
+      "purpose": "DeliveryLocation UI component",
+      "elements": [
+        {
+          "id": "LocationIcon",
+          "type": "icon",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "AddressText",
+          "type": "text",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "ChangeButton",
+          "type": "button",
+          "order": 3,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "Discount": {
+      "type": "data",
+      "purpose": "Discount UI component",
+      "elements": [
+        {
+          "id": "Label",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "Amount",
+          "type": "text",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "DiscountBadge": {
+      "type": "data",
+      "purpose": "DiscountBadge UI component",
+      "elements": [
+        {
+          "id": "BadgeText",
+          "type": "text",
+          "order": 1,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "DiscountPercentage": {
+      "type": "data",
+      "purpose": "DiscountPercentage UI component",
+      "elements": [
+        {
+          "id": "DiscountBadgeText",
+          "type": "text",
+          "order": 1,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "DiscountPrice": {
+      "type": "data",
+      "purpose": "DiscountPrice UI component",
+      "elements": [
+        {
+          "id": "PriceText",
+          "type": "text",
+          "order": 1,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "EWallet": {
+      "type": "display",
+      "purpose": "EWallet UI component",
+      "elements": [
+        {
+          "id": "MethodIcon",
+          "type": "icon",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "MethodName",
+          "type": "text",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "SelectionControl",
+          "type": "control",
+          "order": 3,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "EditCartButton": {
+      "type": "button",
+      "purpose": "EditCartButton UI component",
+      "elements": [
+        {
+          "id": "EditLabel",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "EditIcon",
+          "type": "icon",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "pressed",
+        "disabled",
+        "loading"
+      ],
+      "accessibility": {
+        "semantic": "button",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "EditProfileButton": {
+      "type": "button",
+      "purpose": "EditProfileButton UI component",
+      "elements": [
+        {
+          "id": "EditIcon",
+          "type": "icon",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "ButtonLabel",
+          "type": "text",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "pressed",
+        "disabled",
+        "loading"
+      ],
+      "accessibility": {
+        "semantic": "button",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "EstimatedDelivery": {
+      "type": "data",
+      "purpose": "EstimatedDelivery UI component",
+      "elements": [
+        {
+          "id": "DeliveryLabel",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "DateRange",
+          "type": "text",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "EstimatedDiscount": {
+      "type": "data",
+      "purpose": "EstimatedDiscount UI component",
+      "elements": [
+        {
+          "id": "Label",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "Amount",
+          "type": "text",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "FilterButton": {
+      "type": "button",
+      "purpose": "FilterButton UI component",
+      "elements": [
+        {
+          "id": "FilterIcon",
+          "type": "icon",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "FilterLabel",
+          "type": "text",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "ActiveFilterCount",
+          "type": "text",
+          "order": 3,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "pressed",
+        "disabled",
+        "loading"
+      ],
+      "accessibility": {
+        "semantic": "button",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "FreeShippingVoucher": {
+      "type": "display",
+      "purpose": "FreeShippingVoucher UI component",
+      "elements": [
+        {
+          "id": "VoucherIcon",
+          "type": "icon",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "VoucherDescription",
+          "type": "text",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "ApplyButton",
+          "type": "button",
+          "order": 3,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "HelpCenter": {
+      "type": "display",
+      "purpose": "HelpCenter UI component",
+      "elements": [
+        {
+          "id": "MenuIcon",
+          "type": "icon",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "MenuLabel",
+          "type": "text",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "TrailingChevron",
+          "type": "element",
+          "order": 3,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "HomeTab": {
+      "type": "button",
+      "purpose": "HomeTab UI component",
+      "elements": [
+        {
+          "id": "TabIcon",
+          "type": "icon",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "TabLabel",
+          "type": "text",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "ActiveIndicator",
+          "type": "element",
+          "order": 3,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "pressed",
+        "disabled",
+        "loading"
+      ],
+      "accessibility": {
+        "semantic": "button",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "InstallmentInfo": {
+      "type": "data",
+      "purpose": "InstallmentInfo UI component",
+      "elements": [
+        {
+          "id": "InstallmentText",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "InfoButton",
+          "type": "button",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "LoadMore": {
+      "type": "button",
+      "purpose": "LoadMore UI component",
+      "elements": [
+        {
+          "id": "ButtonLabel",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "LoadingIndicator",
+          "type": "element",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "pressed",
+        "disabled",
+        "loading"
+      ],
+      "accessibility": {
+        "semantic": "button",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "Logo": {
+      "type": "media",
+      "purpose": "Logo UI component",
+      "elements": [
+        {
+          "id": "BrandMark",
+          "type": "element",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "BrandName",
+          "type": "text",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "loading",
+        "loaded",
+        "fallback"
+      ],
+      "accessibility": {
+        "semantic": "image_or_media",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "MoveToWishlistButton": {
+      "type": "button",
+      "purpose": "MoveToWishlistButton UI component",
+      "elements": [
+        {
+          "id": "HeartIcon",
+          "type": "icon",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "ButtonLabel",
+          "type": "text",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "pressed",
+        "disabled",
+        "loading"
+      ],
+      "accessibility": {
+        "semantic": "button",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "MyOrders": {
+      "type": "display",
+      "purpose": "MyOrders UI component",
+      "elements": [
+        {
+          "id": "MenuIcon",
+          "type": "icon",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "MenuLabel",
+          "type": "text",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "TrailingChevron",
+          "type": "element",
+          "order": 3,
+          "required": true
+        },
+        {
+          "id": "OptionalBadge",
+          "type": "element",
+          "order": 4,
+          "required": false
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "OriginalPrice": {
+      "type": "data",
+      "purpose": "OriginalPrice UI component",
+      "elements": [
+        {
+          "id": "PriceText",
+          "type": "text",
+          "order": 1,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "OtherPaymentMethods": {
+      "type": "display",
+      "purpose": "OtherPaymentMethods UI component",
+      "elements": [
+        {
+          "id": "MethodList",
+          "type": "collection",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "MethodOption",
+          "type": "element",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "OtherVariants": {
+      "type": "display",
+      "purpose": "OtherVariants UI component",
+      "elements": [
+        {
+          "id": "VariantLabel",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "VariantOptionList",
+          "type": "collection",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "OverallRating": {
+      "type": "data",
+      "purpose": "OverallRating UI component",
+      "elements": [
+        {
+          "id": "AverageRating",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "StarSummary",
+          "type": "element",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "RatingDistribution",
+          "type": "element",
+          "order": 3,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "PayButton": {
+      "type": "button",
+      "purpose": "PayButton UI component",
+      "elements": [
+        {
+          "id": "ButtonLabel",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "PaymentAmount",
+          "type": "text",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "LockIcon",
+          "type": "icon",
+          "order": 3,
+          "required": true
+        },
+        {
+          "id": "LoadingIndicator",
+          "type": "element",
+          "order": 4,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "pressed",
+        "disabled",
+        "loading"
+      ],
+      "accessibility": {
+        "semantic": "button",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "PaymentMethods": {
+      "type": "display",
+      "purpose": "PaymentMethods UI component",
+      "elements": [
+        {
+          "id": "MenuIcon",
+          "type": "icon",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "MenuLabel",
+          "type": "text",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "TrailingChevron",
+          "type": "element",
+          "order": 3,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "PhoneNumber": {
+      "type": "data",
+      "purpose": "PhoneNumber UI component",
+      "elements": [
+        {
+          "id": "FieldLabel",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "PhoneValue",
+          "type": "control",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "ProductCard": {
+      "type": "display",
+      "purpose": "ProductCard UI component",
+      "elements": [
+        {
+          "id": "ProductImage",
+          "type": "image",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "BadgeGroup",
+          "type": "collection",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "ProductName",
+          "type": "text",
+          "order": 3,
+          "required": true
+        },
+        {
+          "id": "Rating",
+          "type": "text",
+          "order": 4,
+          "required": true
+        },
+        {
+          "id": "Price",
+          "type": "element",
+          "order": 5,
+          "required": true
+        },
+        {
+          "id": "OriginalPrice",
+          "type": "element",
+          "order": 6,
+          "required": true
+        },
+        {
+          "id": "AddButton",
+          "type": "button",
+          "order": 7,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "ProductCarousel": {
+      "type": "container",
+      "purpose": "ProductCarousel UI component",
+      "elements": [
+        {
+          "id": "ProductTrack",
+          "type": "collection",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "ProductCard",
+          "type": "element",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "PaginationControl",
+          "type": "control",
+          "order": 3,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "ProductCheckbox": {
+      "type": "input",
+      "purpose": "ProductCheckbox UI component",
+      "elements": [
+        {
+          "id": "Checkbox",
+          "type": "control",
+          "order": 1,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "focused",
+        "filled",
+        "disabled",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "form_control",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "ProductDetails": {
+      "type": "data",
+      "purpose": "ProductDetails UI component",
+      "elements": [
+        {
+          "id": "DescriptionText",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "ExpandButton",
+          "type": "button",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "ProductGrid": {
+      "type": "container",
+      "purpose": "ProductGrid UI component",
+      "elements": [
+        {
+          "id": "ProductCard",
+          "type": "element",
+          "order": 1,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "ProductImage": {
+      "type": "media",
+      "purpose": "ProductImage UI component",
+      "elements": [
+        {
+          "id": "Image",
+          "type": "image",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "Fallback",
+          "type": "element",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "loading",
+        "loaded",
+        "fallback"
+      ],
+      "accessibility": {
+        "semantic": "image_or_media",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "ProductImages": {
+      "type": "media",
+      "purpose": "ProductImages UI component",
+      "elements": [
+        {
+          "id": "MainImage",
+          "type": "image",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "ThumbnailRail",
+          "type": "image",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "ImageCounter",
+          "type": "image",
+          "order": 3,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "loading",
+        "loaded",
+        "fallback"
+      ],
+      "accessibility": {
+        "semantic": "image_or_media",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "ProductName": {
+      "type": "data",
+      "purpose": "ProductName UI component",
+      "elements": [
+        {
+          "id": "NameText",
+          "type": "text",
+          "order": 1,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "ProductPrice": {
+      "type": "data",
+      "purpose": "ProductPrice UI component",
+      "elements": [
+        {
+          "id": "CurrentPrice",
+          "type": "element",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "OptionalOriginalPrice",
+          "type": "element",
+          "order": 2,
+          "required": false
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "ProductQuantity": {
+      "type": "data",
+      "purpose": "ProductQuantity UI component",
+      "elements": [
+        {
+          "id": "QuantityLabel",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "QuantityValue",
+          "type": "control",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "ProductRating": {
+      "type": "data",
+      "purpose": "ProductRating UI component",
+      "elements": [
+        {
+          "id": "StarIcon",
+          "type": "icon",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "RatingValue",
+          "type": "control",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "ProductSubtotal": {
+      "type": "data",
+      "purpose": "ProductSubtotal UI component",
+      "elements": [
+        {
+          "id": "Label",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "Amount",
+          "type": "text",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "ProductVariant": {
+      "type": "data",
+      "purpose": "ProductVariant UI component",
+      "elements": [
+        {
+          "id": "VariantText",
+          "type": "text",
+          "order": 1,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "ProductVideo": {
+      "type": "media",
+      "purpose": "ProductVideo UI component",
+      "elements": [
+        {
+          "id": "VideoThumbnail",
+          "type": "image",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "PlayButton",
+          "type": "button",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "DurationLabel",
+          "type": "text",
+          "order": 3,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "loading",
+        "loaded",
+        "fallback"
+      ],
+      "accessibility": {
+        "semantic": "image_or_media",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "ProfileButton": {
+      "type": "button",
+      "purpose": "ProfileButton UI component",
+      "elements": [
+        {
+          "id": "ProfileIcon",
+          "type": "icon",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "AccessibleLabel",
+          "type": "text",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "pressed",
+        "disabled",
+        "loading"
+      ],
+      "accessibility": {
+        "semantic": "button",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "ProfileTab": {
+      "type": "button",
+      "purpose": "ProfileTab UI component",
+      "elements": [
+        {
+          "id": "TabIcon",
+          "type": "icon",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "TabLabel",
+          "type": "text",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "ActiveIndicator",
+          "type": "element",
+          "order": 3,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "pressed",
+        "disabled",
+        "loading"
+      ],
+      "accessibility": {
+        "semantic": "button",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "ProfileTitle": {
+      "type": "display",
+      "purpose": "ProfileTitle UI component",
+      "elements": [
+        {
+          "id": "Title",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "SettingsShortcut",
+          "type": "element",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "PromotionalBanner": {
+      "type": "media",
+      "purpose": "PromotionalBanner UI component",
+      "elements": [
+        {
+          "id": "Eyebrow",
+          "type": "element",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "Headline",
+          "type": "element",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "Description",
+          "type": "text",
+          "order": 3,
+          "required": true
+        },
+        {
+          "id": "CallToAction",
+          "type": "element",
+          "order": 4,
+          "required": true
+        },
+        {
+          "id": "BannerImage",
+          "type": "image",
+          "order": 5,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "loading",
+        "loaded",
+        "fallback"
+      ],
+      "accessibility": {
+        "semantic": "image_or_media",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "QuantitySelector": {
+      "type": "input",
+      "purpose": "QuantitySelector UI component",
+      "elements": [
+        {
+          "id": "DecreaseButton",
+          "type": "button",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "QuantityValue",
+          "type": "control",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "IncreaseButton",
+          "type": "button",
+          "order": 3,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "focused",
+        "filled",
+        "disabled",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "form_control",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "RecipientName": {
+      "type": "data",
+      "purpose": "RecipientName UI component",
+      "elements": [
+        {
+          "id": "FieldLabel",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "TextValue",
+          "type": "control",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "RecommendedProducts": {
+      "type": "display",
+      "purpose": "RecommendedProducts UI component",
+      "elements": [
+        {
+          "id": "ProductCarousel",
+          "type": "element",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "ProductCard",
+          "type": "element",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "RelatedProducts": {
+      "type": "display",
+      "purpose": "RelatedProducts UI component",
+      "elements": [
+        {
+          "id": "ProductCarousel",
+          "type": "element",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "ProductCard",
+          "type": "element",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "RemoveButton": {
+      "type": "button",
+      "purpose": "RemoveButton UI component",
+      "elements": [
+        {
+          "id": "TrashIcon",
+          "type": "icon",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "AccessibleLabel",
+          "type": "text",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "pressed",
+        "disabled",
+        "loading"
+      ],
+      "accessibility": {
+        "semantic": "button",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "ResultCount": {
+      "type": "data",
+      "purpose": "ResultCount UI component",
+      "elements": [
+        {
+          "id": "CountText",
+          "type": "text",
+          "order": 1,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "ReviewCount": {
+      "type": "data",
+      "purpose": "ReviewCount UI component",
+      "elements": [
+        {
+          "id": "ReviewCountText",
+          "type": "text",
+          "order": 1,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "ReviewFilters": {
+      "type": "input",
+      "purpose": "ReviewFilters UI component",
+      "elements": [
+        {
+          "id": "FilterChips",
+          "type": "element",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "FilterChip",
+          "type": "element",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "focused",
+        "filled",
+        "disabled",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "form_control",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "SearchBar": {
+      "type": "input",
+      "purpose": "SearchBar UI component",
+      "elements": [
+        {
+          "id": "SearchIcon",
+          "type": "icon",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "SearchInput",
+          "type": "control",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "ClearButton",
+          "type": "button",
+          "order": 3,
+          "required": true
+        },
+        {
+          "id": "VoiceSearchButton",
+          "type": "button",
+          "order": 4,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "focused",
+        "filled",
+        "disabled",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "form_control",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "SectionTitle": {
+      "type": "display",
+      "purpose": "SectionTitle UI component",
+      "elements": [
+        {
+          "id": "Title",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "OptionalSubtitle",
+          "type": "element",
+          "order": 2,
+          "required": false
+        },
+        {
+          "id": "OptionalAction",
+          "type": "element",
+          "order": 3,
+          "required": false
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "SelectAllCheckbox": {
+      "type": "input",
+      "purpose": "SelectAllCheckbox UI component",
+      "elements": [
+        {
+          "id": "Checkbox",
+          "type": "control",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "Label",
+          "type": "text",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "SelectedCount",
+          "type": "text",
+          "order": 3,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "focused",
+        "filled",
+        "disabled",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "form_control",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "SelectedItemCount": {
+      "type": "data",
+      "purpose": "SelectedItemCount UI component",
+      "elements": [
+        {
+          "id": "CountText",
+          "type": "text",
+          "order": 1,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "SellerLocation": {
+      "type": "data",
+      "purpose": "SellerLocation UI component",
+      "elements": [
+        {
+          "id": "LocationIcon",
+          "type": "icon",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "LocationText",
+          "type": "text",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "ServiceFee": {
+      "type": "data",
+      "purpose": "ServiceFee UI component",
+      "elements": [
+        {
+          "id": "Label",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "Amount",
+          "type": "text",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "Settings": {
+      "type": "display",
+      "purpose": "Settings UI component",
+      "elements": [
+        {
+          "id": "MenuIcon",
+          "type": "icon",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "MenuLabel",
+          "type": "text",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "TrailingChevron",
+          "type": "element",
+          "order": 3,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "SettingsButton": {
+      "type": "button",
+      "purpose": "SettingsButton UI component",
+      "elements": [
+        {
+          "id": "SettingsIcon",
+          "type": "icon",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "AccessibleLabel",
+          "type": "text",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "pressed",
+        "disabled",
+        "loading"
+      ],
+      "accessibility": {
+        "semantic": "button",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "ShareButton": {
+      "type": "button",
+      "purpose": "ShareButton UI component",
+      "elements": [
+        {
+          "id": "Content",
+          "type": "element",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "OptionalIcon",
+          "type": "icon",
+          "order": 2,
+          "required": false
+        },
+        {
+          "id": "OptionalSupportingText",
+          "type": "text",
+          "order": 3,
+          "required": false
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "pressed",
+        "disabled",
+        "loading"
+      ],
+      "accessibility": {
+        "semantic": "button",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "ShippingCost": {
+      "type": "data",
+      "purpose": "ShippingCost UI component",
+      "elements": [
+        {
+          "id": "CostLabel",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "CostValue",
+          "type": "control",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "ShippingFee": {
+      "type": "data",
+      "purpose": "ShippingFee UI component",
+      "elements": [
+        {
+          "id": "Label",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "Amount",
+          "type": "text",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "ShippingOptions": {
+      "type": "container",
+      "purpose": "ShippingOptions UI component",
+      "elements": [
+        {
+          "id": "OptionList",
+          "type": "collection",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "ShippingOption",
+          "type": "element",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "ShippingService": {
+      "type": "data",
+      "purpose": "ShippingService UI component",
+      "elements": [
+        {
+          "id": "ServiceName",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "ServiceLogo",
+          "type": "image",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "ShippingType": {
+      "type": "data",
+      "purpose": "ShippingType UI component",
+      "elements": [
+        {
+          "id": "TypeLabel",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "TypeValue",
+          "type": "control",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "ShopTab": {
+      "type": "button",
+      "purpose": "ShopTab UI component",
+      "elements": [
+        {
+          "id": "TabIcon",
+          "type": "icon",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "TabLabel",
+          "type": "text",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "ActiveIndicator",
+          "type": "element",
+          "order": 3,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "pressed",
+        "disabled",
+        "loading"
+      ],
+      "accessibility": {
+        "semantic": "button",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "ShopTitle": {
+      "type": "display",
+      "purpose": "ShopTitle UI component",
+      "elements": [
+        {
+          "id": "Title",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "Subtitle",
+          "type": "element",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "SignOutButton": {
+      "type": "button",
+      "purpose": "SignOutButton UI component",
+      "elements": [
+        {
+          "id": "SignOutIcon",
+          "type": "icon",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "ButtonLabel",
+          "type": "text",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "pressed",
+        "disabled",
+        "loading"
+      ],
+      "accessibility": {
+        "semantic": "button",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "SimilarProducts": {
+      "type": "display",
+      "purpose": "SimilarProducts UI component",
+      "elements": [
+        {
+          "id": "ProductCarousel",
+          "type": "element",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "ProductCard",
+          "type": "element",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "SizeSelection": {
+      "type": "input",
+      "purpose": "SizeSelection UI component",
+      "elements": [
+        {
+          "id": "Label",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "SelectedValue",
+          "type": "control",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "SizeOptionList",
+          "type": "collection",
+          "order": 3,
+          "required": true
+        },
+        {
+          "id": "SizeOption",
+          "type": "element",
+          "order": 4,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "focused",
+        "filled",
+        "disabled",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "form_control",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "SoldCount": {
+      "type": "data",
+      "purpose": "SoldCount UI component",
+      "elements": [
+        {
+          "id": "SoldCountText",
+          "type": "text",
+          "order": 1,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "SortButton": {
+      "type": "button",
+      "purpose": "SortButton UI component",
+      "elements": [
+        {
+          "id": "SortIcon",
+          "type": "icon",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "SortLabel",
+          "type": "text",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "SelectedSortValue",
+          "type": "control",
+          "order": 3,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "pressed",
+        "disabled",
+        "loading"
+      ],
+      "accessibility": {
+        "semantic": "button",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "Specifications": {
+      "type": "data",
+      "purpose": "Specifications UI component",
+      "elements": [
+        {
+          "id": "SpecificationList",
+          "type": "collection",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "SpecificationRow",
+          "type": "element",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "SpecificationLabel",
+          "type": "text",
+          "order": 3,
+          "required": true
+        },
+        {
+          "id": "SpecificationValue",
+          "type": "control",
+          "order": 4,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "StoreBadge": {
+      "type": "data",
+      "purpose": "StoreBadge UI component",
+      "elements": [
+        {
+          "id": "BadgeText",
+          "type": "text",
+          "order": 1,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "StoreCheckbox": {
+      "type": "input",
+      "purpose": "StoreCheckbox UI component",
+      "elements": [
+        {
+          "id": "Checkbox",
+          "type": "control",
+          "order": 1,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "focused",
+        "filled",
+        "disabled",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "form_control",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "StoreName": {
+      "type": "data",
+      "purpose": "StoreName UI component",
+      "elements": [
+        {
+          "id": "StoreLogo",
+          "type": "image",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "StoreNameText",
+          "type": "text",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "StoreRating": {
+      "type": "data",
+      "purpose": "StoreRating UI component",
+      "elements": [
+        {
+          "id": "StarIcon",
+          "type": "icon",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "RatingValue",
+          "type": "control",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "ReviewCount",
+          "type": "text",
+          "order": 3,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "StoreVoucher": {
+      "type": "display",
+      "purpose": "StoreVoucher UI component",
+      "elements": [
+        {
+          "id": "VoucherIcon",
+          "type": "icon",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "VoucherDescription",
+          "type": "text",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "ApplyButton",
+          "type": "button",
+          "order": 3,
+          "required": true
+        },
+        {
+          "id": "AppliedState",
+          "type": "element",
+          "order": 4,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "TokopediaVoucher": {
+      "type": "display",
+      "purpose": "TokopediaVoucher UI component",
+      "elements": [
+        {
+          "id": "VoucherIcon",
+          "type": "icon",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "VoucherDescription",
+          "type": "text",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "ApplyButton",
+          "type": "button",
+          "order": 3,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "TotalPayment": {
+      "type": "data",
+      "purpose": "TotalPayment UI component",
+      "elements": [
+        {
+          "id": "Label",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "Amount",
+          "type": "text",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "TotalPrice": {
+      "type": "data",
+      "purpose": "TotalPrice UI component",
+      "elements": [
+        {
+          "id": "Label",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "Amount",
+          "type": "text",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "ViewAllButton": {
+      "type": "button",
+      "purpose": "ViewAllButton UI component",
+      "elements": [
+        {
+          "id": "ButtonLabel",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "ChevronIcon",
+          "type": "icon",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "pressed",
+        "disabled",
+        "loading"
+      ],
+      "accessibility": {
+        "semantic": "button",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "VirtualAccount": {
+      "type": "display",
+      "purpose": "VirtualAccount UI component",
+      "elements": [
+        {
+          "id": "MethodIcon",
+          "type": "icon",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "MethodName",
+          "type": "text",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "SelectionControl",
+          "type": "control",
+          "order": 3,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "VisitStore": {
+      "type": "button",
+      "purpose": "VisitStore UI component",
+      "elements": [
+        {
+          "id": "ButtonLabel",
+          "type": "text",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "ExternalLinkIcon",
+          "type": "icon",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "pressed",
+        "disabled",
+        "loading"
+      ],
+      "accessibility": {
+        "semantic": "button",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "Wishlist": {
+      "type": "display",
+      "purpose": "Wishlist UI component",
+      "elements": [
+        {
+          "id": "MenuIcon",
+          "type": "icon",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "MenuLabel",
+          "type": "text",
+          "order": 2,
+          "required": true
+        },
+        {
+          "id": "TrailingChevron",
+          "type": "element",
+          "order": 3,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "accessibility": {
+        "semantic": "appropriate_semantic_element",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    },
+    "WishlistButton": {
+      "type": "button",
+      "purpose": "WishlistButton UI component",
+      "elements": [
+        {
+          "id": "HeartIcon",
+          "type": "icon",
+          "order": 1,
+          "required": true
+        },
+        {
+          "id": "AccessibleLabel",
+          "type": "text",
+          "order": 2,
+          "required": true
+        }
+      ],
+      "props": {
+        "id": {
+          "type": "string",
+          "required": true
+        },
+        "className": {
+          "type": "string",
+          "required": false
+        },
+        "visible": {
+          "type": "boolean",
+          "default": true
+        }
+      },
+      "states": [
+        "default",
+        "pressed",
+        "disabled",
+        "loading"
+      ],
+      "accessibility": {
+        "semantic": "button",
+        "keyboardAccessible": true,
+        "accessibleNameRequired": true
+      }
+    }
+  },
+  "componentCatalog": {
+    "version": "1.0",
+    "description": "Reusable UI component definitions referenced by AppLayout, page sections, Header variants, BottomNavigation and BottomAction.",
+    "conventions": {
+      "spacingUnit": "4px",
+      "iconStyle": "lucide-outline",
+      "responsive": "mobile-first",
+      "maxContentWidth": "500px",
+      "interaction": "All actionable elements must expose an accessible name and a defined action in navigation.actions or a page-level interaction contract.",
+      "data": "Data components bind to page or shared state; no mock business values are implied by this catalog."
+    }
   }
 }
