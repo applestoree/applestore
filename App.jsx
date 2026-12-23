@@ -212,7 +212,7 @@ export default function App() {
     setCart(prev=>({...prev,[p.id]:{product:p,qty:(prev[p.id]?.qty||0)+qty}}));
     setSelectedIds(prev=>prev.includes(p.id)?prev:[...prev,p.id]);
   };
-  const updateQty=(id,qty)=>setCart(prev=>{if(qty<=0){const next={...prev};delete next[id];setSelectedIds(ids=>ids.filter(x=>x!==id));return next;}return {...prev,[id]:{...prev[id],qty}};});
+  const updateQty=(id,qty)=>{if(qty<=0){setCart(prev=>{const next={...prev};delete next[id];return next;});setSelectedIds(ids=>ids.filter(x=>x!==id));return;}setCart(prev=>({...prev,[id]:{...prev[id],qty}}));};
   const removeItem=id=>{setCart(prev=>{const next={...prev};delete next[id];return next;});setSelectedIds(prev=>prev.filter(x=>x!==id));};
   const moveToWishlist=id=>{setWishlist(prev=>prev.includes(id)?prev:[...prev,id]);removeItem(id);};
   const searchSubmit=e=>{e.preventDefault();if(route!=="/shop"){window.history.pushState({},"","/shop");setRoute("/shop");window.scrollTo?.(0,0);}};
