@@ -43,28 +43,6 @@ function Button({ children, variant = "primary", className = "", ...props }) {
   return <button className={`button button--${variant} ${className}`} {...props}>{children}</button>;
 }
 
-function ProductCard({ product, onOpen, onAdd }) {
-  return (
-    <article className="product-card">
-      <button className="product-card__image" onClick={() => onOpen(product.id)} aria-label={`View ${product.name}`}>
-        <img src={product.image} alt={product.name} loading="lazy" />
-        {product.badge && <span className="product-badge">{product.badge}</span>}
-      </button>
-      <div className="product-card__body">
-        <button className="product-card__name" onClick={() => onOpen(product.id)}>{product.name}</button>
-        <div className="rating"><Icon name="star" size={13} fill="#F5A623" /> {product.rating} <span>· {product.sold}+ sold</span></div>
-        <strong className="product-card__price">{money(product.price)}</strong>
-        {product.oldPrice && <span className="old-price">{money(product.oldPrice)}</span>}
-        <Button variant="outline" className="add-small" onClick={() => onAdd(product)}> <Icon name="plus" size={15} /> Add</Button>
-      </div>
-    </article>
-  );
-}
-
-
-function SpecSection({id,children,className=""}) {
-  return <section data-section={id} className={"section-block spec-section "+className}>{children}</section>;
-}
 function Header({page,query,setQuery,cartCount,navigate,onSearch,onShare,editMode,setEditMode}) {
   const config={
     home:["Logo","SearchBar","CartButton","ProfileButton"],
